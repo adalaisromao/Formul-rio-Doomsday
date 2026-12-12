@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    background-image: url('doom.webp');
+    background-size: cover;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 300px;
+    margin: 0 auto;
+}
+h1{
+    text-align: center;
+    color: #1f5d30;
+  margin: 0;
+  font-family: oxanium;
+  font-size: 50px;
+  -webkit-text-stroke: 3px #0f0e0e;
+}
+.título {
+    text-align: center;
+    color: #d8c5c5;
+  
+}
+input{
+    font-size: 20px;
+    padding: 10px;
+    font-family: oxanium;
+    color:#3e8551
+     
+}
+label{
+    font-size: 30px;
+    font-family: oxanium;
+color:#81c392
+}
+option{
+    font-size: 20px;
+    font-family: oxanium;
+    color:#3e8551
+}
+.esquerda{
+    position: absolute;
+    bottom: 0px;
+    left: 50px;
+    width: 350px;
+    
+}
+.direita{
+    position: absolute;
+    bottom: 0px;
+    right: 50px;
+    width: 350px;
+    
+}
+
