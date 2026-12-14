@@ -61,4 +61,40 @@ option{
     width: 350px;
     
 }
+.rodape {
+    position: relative;
+    margin-top: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: #1f5d30;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 30px;
+}
+.conteudo {
+    position: relative;
+    min-height: 100vh;
+}
+.links{
+font-family: oxanium;
+    font-size: 20px;
+    color:#8ebc9b;
 
+}
+h2{
+    font-family: oxanium;
+    font-size: 30px;
+
+}
+a{
+    text-decoration: none;
+    color:#8ebc9b;
+    font-family: oxanium;
+    font-size: 30px;
+}
+.final{
+    font-family: oxanium;
+    font-size: 20px;
+    color:#8ebc9b
+}
